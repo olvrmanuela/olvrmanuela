@@ -1,8 +1,8 @@
-<img align="right" width="190" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Snoopy digitando" />
+<img align="right" width="190" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="Snoopy digitando" />
 
 ### Olá, eu sou a Manuela! 👩🏻‍💻✨
 
-**Software Engineer | .NET & C# | Angular | Cloud & Arquitetura Distribuída**
+**Software Engineer | C# | .NET | APIs RESTful | Microsserviços | SQL & Cloud**
 
 Engenheira de Software graduada em Análise e Desenvolvimento de Sistemas, com **mais de 4 anos de experiência** no desenvolvimento de sistemas escaláveis, APIs de alta disponibilidade e integrações críticas nos setores financeiro e corporativo — com passagens pelo **Banco Inter** e **TOTVS**.
 
