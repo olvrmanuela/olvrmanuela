@@ -1,4 +1,3 @@
-<img align="right" width="190" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="Snoopy digitando" />
 
 ### Olá, eu sou a Manuela! 👩🏻‍💻✨
 
