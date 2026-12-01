@@ -24,10 +24,3 @@ Apaixonada por resolver problemas complexos, construir arquiteturas limpas e col
 * **Qualidade & Integrações:** Testes Unitários (xUnit), Integrações SOAP/Legado, Python
 
 ---
-
-### 📊 Estatísticas & Linguagens
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=olvrmanuela&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=olvrmanuela&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
